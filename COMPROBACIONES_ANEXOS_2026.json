@@ -1,0 +1,74 @@
+{
+  "fecha": "2026-11-14",
+  "tipo": "revision_posterior_independiente",
+  "datos": "sinteticos; no son resultados reales de las practicas",
+  "comprobaciones": [
+    {
+      "proyecto": "Matematicas",
+      "entorno": "Python / NumPy 2.3.5",
+      "resultado": "15 pruebas superadas"
+    },
+    {
+      "proyecto": "Machine Learning",
+      "entorno": "Python / scikit-learn 1.8.0 / pandas 2.2.3 / NumPy 2.3.5",
+      "resultado": "6 pruebas superadas; incluye entrenamiento y evaluacion sintetica"
+    },
+    {
+      "proyecto": "Spark Scala",
+      "entorno": "Spark 3.5.7 / Scala 2.12.18 / Java 21.0.13",
+      "resultado": "8 comprobaciones superadas al cargar el archivo Scala real"
+    },
+    {
+      "proyecto": "Estadistica",
+      "entorno": "R 4.6.0 mediante WebR en Node",
+      "resultado": "10 comprobaciones superadas"
+    },
+    {
+      "proyecto": "PostgreSQL",
+      "entorno": "PostgreSQL mediante PGlite en memoria",
+      "resultado": "8 comprobaciones de esquema y restricciones superadas"
+    },
+    {
+      "proyecto": "GoogleSQL",
+      "entorno": "SQLGlot y DuckDB",
+      "resultado": "11 comprobaciones semanticas superadas tras conversion; no ejecucion nativa en BigQuery"
+    }
+  ],
+  "pendiente": [
+    "Datasets originales y sus metadatos",
+    "BigQuery nativo y esquema real",
+    "Validacion de supuestos y generalizacion con datos reales"
+  ],
+  "huellas_sha256_originales": {
+    "MGD9": {
+      "CargaImagenesPBI.ipynb": "823c51c017a50e3b856f8159f59dc358fbc10255636d896ea6799d91cc57f71f"
+    },
+    "Practica_SQL": {
+      "1. DER_explicación.docx": "354b1a91553bf9c7dea79c76363c1bf6040be2628b28bf6a06b461deca51018d",
+      "1. DER_explicación.pdf": "f85ee65f8b043dcb20d37d0e41744c18795279dd956aa55c706df190519ab4f8",
+      "1.Practica_diagrama2.drawio.png": "304d2584c35fb16a90cc8848681121d886206c0b15567aa04623354f688d6020",
+      "2. CREACIÓN DE BASE DE DATOS.sql": "435e4cf9c7435ba6255ecf3ba6f80dc4703db3ba9f29540cd2f7e26622c21048",
+      "3. CREAR TABLA DE ivr_detail..sql": "48238bfb9fd60951dc44f174957a61be88f80e292fdbf334a670974340b9f5c2",
+      "4. CREAR TABLA DE ivr_summary.sql": "98f0b1b86c0c0e55752dcaaf3a3b13475a2da4b8c34381e5a2b3d0f1303de75b",
+      "5. CREAR FUNCIÓN DE LIMPIEZA DE ENTEROS.sql": "33c09e8f27d835c5cb96e3bf131a75641d65e0bc4d2de8fff93012cee0c93a2d"
+    },
+    "Practica_DataProcessing": {
+      "Practica_final.dbc": "187962919bdea0727cd36b59a19e5d2f239f7b3d8e3b60e6b5f6e2118f4b7a76",
+      "Practica_final.scala": "c5bfa873bff00ad81a191fc040b772043ada65919bf6ad18f1ed34792b8db048"
+    },
+    "Practica_ML": {
+      "Práctica_ML_DanielMartin_v4.ipynb": "ae24932ec16075e3e24750ed27730084f8c571333046b93477d3860d7bbe5568",
+      "airbnb-listings-extract_test.csv": "6fe2e3098284134b2b410c2733b7670e90824dbc443f488c4e2815538a55764c"
+    },
+    "Practica_estadistica": {
+      "Practica-DanielMartin2.qmd": "dc43767cf8e236abb028545aacb2463b893ea50eede3086e9bac7b047a62cd3a"
+    },
+    "Practica_AlgebraCalculoGeometria": {
+      "ALG00-Practica.ipynb": "ac794381f6de3e1d8ad9171028147a4a08d74fb6a65b3ce905f919b678beca81"
+    },
+    "Practica_arquitectura_datos": {
+      "Practica_DaniM.docx": "dfdd9f3764c7fc410e66916a45084187fb11ffb2cd5ac7bb194158a84667d1c9",
+      "TranscriptorCallCenter.drawio": "5ae0e03929ab162d2fbdec78ca4066170b12132a47c1283c5c03ef9316849681"
+    }
+  }
+}

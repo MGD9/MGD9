@@ -1,46 +1,69 @@
+![Dani: personas, datos e inteligencia artificial](banner.svg)
+
 # Hola, soy Dani 👋
 
-Vengo del mundo comercial y de la supervisión de equipos. Me gusta entender dónde se atasca un proceso, poner orden en los datos y buscar una forma más sencilla de trabajar. Por eso me formé en Big Data e Inteligencia Artificial con KeepCoding.
+### Experiencia comercial · Análisis de datos · Automatización · IA aplicada
 
-Aquí recojo ese recorrido: desde mis primeras prácticas de programación hasta las aplicaciones que estoy desarrollando con apoyo de IA. Cada proyecto explica qué hace, cómo está organizado y qué tiene pendiente. La idea es que se entienda sin tener que hacer arqueología entre archivos.
+Me gusta entender un problema, poner orden y convertirlo en algo que se pueda usar. Vengo del mundo comercial y de la supervisión de equipos; me formé en Big Data e Inteligencia Artificial con KeepCoding para unir esa experiencia con la tecnología.
 
-## En qué estoy centrado
+Aquí conviven mis primeras prácticas y los proyectos que estoy construyendo ahora. Se puede ver de dónde parto, cómo han evolucionado mis soluciones y qué he comprobado. Aprender también consiste en volver a un código antiguo y pensar: «vale, ahora lo haría de otra forma».
 
-Quiero unir mi experiencia comercial con el análisis de datos, la automatización y la adopción de IA. Me interesan especialmente Sales Operations, Business Intelligence, la mejora de procesos y la formación para que otras personas puedan usar estas herramientas.
+**[Ver proyectos](CATALOGO.md) · [Originales y versiones revisadas](ANEXOS.md) · [Cómo está organizado](#mi-recorrido)**
 
-Trabajo con SQL, Power Query y Power BI; y sigo desarrollando mi base en Python, Spark, Scala y herramientas de IA. Distingo los ejercicios de formación de los proyectos en desarrollo: un diseño o una prueba no equivale a una solución funcionando en una empresa.
+## Lo que quiero aportar
 
-## Proyectos actuales
+- **Operación comercial:** seguimiento de equipos, indicadores y mejora de procesos.
+- **Datos que ayuden a decidir:** SQL, Power Query y Power BI, conectados con preguntas de negocio.
+- **Automatización e IA aplicada:** herramientas útiles y formación para que otras personas puedan utilizarlas.
 
-| Proyecto | Para qué lo estoy construyendo | Situación |
-| --- | --- | --- |
-| **NAPPOL** | Preparar Policía Nacional con explicaciones sencillas, tests y repaso de errores. | Piloto privado. Temario desarrollado parcialmente. |
-| **Rumbo I2** | Organizar el estudio de AEAT I2 con lecturas guiadas, mapas, preguntas y seguimiento. | Aplicación privada en desarrollo. |
+Mi foco está en Sales Operations, Business Intelligence y adopción de IA. La experiencia de negocio es mi punto de partida; la parte técnica sigue creciendo con cada proyecto.
 
-Estos proyectos tienen repositorios privados. Los recojo para explicar mi trabajo actual; el código y las aplicaciones requieren acceso autorizado.
+## Aplicaciones que estoy construyendo
 
-## Prácticas de mi formación
+| NAPPOL | Rumbo I2 |
+| --- | --- |
+| Estudio para Policía Nacional: explicaciones sencillas, práctica y repaso de errores. | Estudio para AEAT I2: lecturas guiadas, mapas, tests y seguimiento. |
+| Piloto privado con contenido desarrollado parcialmente. | Aplicación privada en desarrollo. |
+| [Repositorio privado](https://github.com/MGD9/NAPPOL) | [Repositorio privado](https://github.com/MGD9/Rumbo-I2) |
 
-| Proyecto | Qué trabajé | Por dónde empezar |
-| --- | --- | --- |
-| [SQL y bases de datos](https://github.com/MGD9/Practica_SQL) | Modelo relacional de una escuela y consultas de llamadas de un contact center. | README: separa PostgreSQL de BigQuery y señala las correcciones pendientes. |
-| [Arquitectura de datos](https://github.com/MGD9/Practica_arquitectura_datos) | Diseño de un sistema para transcribir y analizar llamadas. | README y diagrama editable. Es una propuesta de arquitectura. |
-| [Procesamiento con Spark](https://github.com/MGD9/Practica_DataProcessing) | Análisis de datos de felicidad, renta y esperanza de vida con Scala. | README: datos necesarios y límites de los cálculos originales. |
-| [Machine Learning](https://github.com/MGD9/Practica_ML) | Exploración y modelos de regresión sobre anuncios de Airbnb. | README: recorrido del cuaderno y revisión de la validación. |
-| [Estadística](https://github.com/MGD9/Practica_estadistica) | Limpieza, contraste de medias, agrupación de barrios y PCA con R. | README: requisitos y datos que faltan para reproducirlo. |
-| [Álgebra, cálculo y geometría](https://github.com/MGD9/Practica_AlgebraCalculoGeometria) | Multiconjuntos, SVD, regresión y similitud con Python. | README: bloques del cuaderno y recursos externos necesarios. |
+Las aplicaciones se desarrollan con apoyo de IA. Los repositorios y sus registros distinguen el contenido disponible, las pruebas y los pendientes. El acceso requiere autorización.
 
-Son trabajos de aprendizaje. Conservo los originales y explico lo que hoy revisaría; las salidas antiguas de un cuaderno no son una validación actual de sus resultados.
+## Tres proyectos para empezar a conocer mi trabajo
 
-## Una utilidad pequeña, pero práctica
+### 📞 SQL y análisis de llamadas
 
-[Preparar imágenes para Power BI](IMAGENES-POWERBI.md): un cuaderno para redimensionar imágenes de una carpeta y guardar las copias por separado.
+Una base de datos para una escuela y un ejercicio de información de llamadas. Conecta con una pregunta de mi terreno: cómo convertir la actividad de un contact center en datos que un responsable pueda entender.
 
-## Cómo está organizado este GitHub
+**[Ver proyecto](https://github.com/MGD9/Practica_SQL) · [Ver la revisión posterior](https://github.com/MGD9/Practica_SQL/blob/main/ANEXO_REVISION_2026.md)**
 
-- Un repositorio por proyecto, con sus fuentes e historial.
-- Un README con objetivo, archivos, uso y estado real.
-- Las prácticas antiguas se conservan como parte de mi recorrido.
-- Los proyectos vacíos de inicio se recogen como histórico en el catálogo.
+### 🧠 Machine Learning con Airbnb
 
-[Ver el catálogo y el estado de la revisión](CATALOGO.md).
+Exploración de datos y comparación de modelos para estimar precios. La revisión posterior explica y elimina las fugas de información identificadas, con un proceso de entrenamiento separado de la prueba.
+
+**[Ver proyecto](https://github.com/MGD9/Practica_ML) · [Ver la revisión posterior](https://github.com/MGD9/Practica_ML/blob/main/ANEXO_REVISION_2026.md)**
+
+### 🗃️ Arquitectura para analizar llamadas
+
+Propuesta para organizar transcripciones, transformaciones y consultas. Una forma de bajar un problema de negocio a un diseño técnico que se pueda discutir. Es un diseño conceptual, con su diagrama y su explicación.
+
+**[Ver proyecto y diagrama](https://github.com/MGD9/Practica_arquitectura_datos)**
+
+## Mi recorrido
+
+| Etapa | Qué encontrarás |
+| --- | --- |
+| **Primeros pasos** | Ejercicios de formación y sus archivos originales, con sus aciertos y sus límites. |
+| **Revisión posterior** | Anexos de noviembre de 2026: código alternativo, motivos de los cambios y comprobaciones. |
+| **Proyectos actuales** | Aplicaciones en desarrollo con documentación, historial y registros de entrega. |
+
+También puedes explorar [Spark y Scala](https://github.com/MGD9/Practica_DataProcessing), [estadística con R](https://github.com/MGD9/Practica_estadistica) y [matemáticas con Python](https://github.com/MGD9/Practica_AlgebraCalculoGeometria).
+
+## Una herramienta pequeña que sí resuelve algo
+
+[Preparar imágenes para Power BI](IMAGENES-POWERBI.md): una utilidad para redimensionar imágenes y guardar copias. Se conservan tanto el original como su revisión.
+
+## Cómo trabajo este portfolio
+
+Cada proyecto explica el problema, sus archivos, cómo usarlo y el estado de sus pruebas. Las entregas iniciales se conservan; las mejoras posteriores se añaden por separado. Los resultados sintéticos se identifican como tales y no se presentan como resultados de negocio.
+
+[Catálogo completo](CATALOGO.md) · [Índice de anexos](ANEXOS.md) · [Referencia de la presentación](REFERENCIAS-PERFIL.md)

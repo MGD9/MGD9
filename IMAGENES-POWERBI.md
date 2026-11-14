@@ -1,14 +1,15 @@
-# Preparar imágenes para Power BI
+# Preparar imágenes para Power BI: original y revisión
 
-Una utilidad que hice para dejar las imágenes de una carpeta con el mismo tamaño: 300 × 300 píxeles. Guarda las copias en `redimensionadas/` y conserva los originales.
+La utilidad inicial se conserva en [CargaImagenesPBI.ipynb](CargaImagenesPBI.ipynb), recuperada exactamente desde su commit original de 2024. Incluye sus rutas y salidas históricas; no es la versión indicada para ejecutar hoy sin adaptación.
 
-## Cómo usarla
+La revisión posterior está en [ANEXO_IMAGENES_2026.ipynb](ANEXO_IMAGENES_2026.ipynb). Retoma la misma tarea: redimensionar a 300 × 300 y guardar copias en redimensionadas/. Se sustituyó la ruta de trabajo por un ejemplo genérico, se retiraron las salidas anteriores y se actualizó el filtro de Pillow a Image.Resampling.LANCZOS.
 
-1. Instala Python 3, Jupyter y Pillow: `python -m pip install jupyter pillow`.
-2. Abre [CargaImagenesPBI.ipynb](CargaImagenesPBI.ipynb) con Jupyter.
-3. Cambia `carpeta` por una ruta de tu ordenador. El ejemplo es una ruta genérica; no lleva datos ni carpetas de trabajo personales.
-4. Ejecuta las celdas en orden y revisa las imágenes de salida.
+## Uso de la versión revisada
 
-La redimensión fuerza un cuadrado; puede deformar imágenes que tengan otra proporción. No conecta con Power BI ni publica informes. Evita imágenes con el mismo nombre salvo la extensión si vas a convertir formatos por tu cuenta.
+1. Instala Python 3, Jupyter y Pillow.
+2. Abre ANEXO_IMAGENES_2026.ipynb y configura la carpeta.
+3. Ejecuta las celdas en orden y revisa las copias.
 
-El cuaderno se ha limpiado de salidas antiguas y rutas personales. El uso de Pillow se comprueba con imágenes de prueba locales; eso no equivale a probar una carpeta real del usuario. La revisión exacta figura en el catálogo del perfil.
+El tamaño cuadrado puede deformar la proporción original; no se ha cambiado esa decisión del ejercicio. No conecta ni publica en Power BI.
+
+Prueba local superada con Pillow 13.0.0 y una imagen sintética: salida 300 × 300 y hash del original conservado. No se ha procesado una carpeta real del usuario. El código original se conserva para mostrar el punto de partida; la revisión es actual, no una ejecución histórica acreditada.

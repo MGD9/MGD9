@@ -23,10 +23,14 @@ Este índice recoge el recorrido público del perfil. Los proyectos privados con
 
 ## Utilidad de imágenes
 
-[CargaImagenesPBI.ipynb](CargaImagenesPBI.ipynb) y [su guía](IMAGENES-POWERBI.md) conservan la pequeña utilidad de redimensión. Se eliminaron rutas personales, salidas de ejecuciones anteriores y la referencia de Colab que dependía de ellas. Se sustituyó `Image.ANTIALIAS` por `Image.Resampling.LANCZOS`, según las notas oficiales de [Pillow 10](https://pillow.readthedocs.io/en/stable/releasenotes/10.0.0.html#constants).
+[CargaImagenesPBI.ipynb](CargaImagenesPBI.ipynb) y [su guía](IMAGENES-POWERBI.md) conservan la pequeña utilidad de redimensión. El original se conserva y la revisión separada usa una ruta genérica, sin salidas anteriores ni referencias de Colab. Se sustituyó `Image.ANTIALIAS` por `Image.Resampling.LANCZOS`, según las notas oficiales de [Pillow 10](https://pillow.readthedocs.io/en/stable/releasenotes/10.0.0.html#constants).
 
 Comprobación local: celdas Python ejecutadas con Pillow 13.0.0 y una imagen sintética. La copia mide 300 × 300 y el original conserva su hash SHA-256. La celda de instalación no se ejecutó porque Pillow ya estaba disponible. Esto no acredita el procesamiento de una carpeta real del usuario.
 
 ## Alcance de la limpieza
 
 Se conserva el historial y los nombres de repositorios. La revisión documental se basa en los archivos actuales; no se han reentrenado modelos, ejecutado Databricks, contratado servicios cloud ni comprobado todas las salidas históricas. Cada práctica recoge lo que falta para repetirla y validarla. Una documentación más clara no corrige por sí sola el código antiguo.
+
+## Evolución posterior de esta revisión
+
+El 14/11/2026 se añadieron [anexos con código alternativo](ANEXOS.md), conservando las entregas iniciales. La utilidad de imágenes original se recuperó exactamente desde el commit 04d1be41de5c05d61250801d223432e6401e19f4 y su mejora pasó a ANEXO_IMAGENES_2026.ipynb. Este es el estado posterior al informe inicial de limpieza. Las pruebas y sus límites actuales están en los anexos, sin atribuir resultados reales a datos sintéticos.
